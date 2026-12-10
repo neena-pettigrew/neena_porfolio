@@ -1,0 +1,80 @@
+{% extends 'portfolio/base.html' %}
+
+{% block content %}
+
+<div class="hero mb-5">
+
+    <p class="text-uppercase">
+        Welcome to my portfolio
+    </p>
+
+    <h1 class="display-4 fw-bold">
+        Hi, I'm Neena Pettigrew.
+    </h1>
+
+    <h4>
+        Management Information Systems & Marketing
+    </h4>
+
+    <p class="lead mt-3">
+        I am a Baylor University student interested
+        in using technology, artificial intelligence,
+        and data to solve business problems.
+    </p>
+
+    <a href="{% url 'portfolio:projects' %}" class="btn btn-primary">
+        Explore My Projects
+    </a>
+
+    <a href="{% url 'portfolio:resume' %}" class="btn btn-outline-dark">
+        View My Resume
+    </a>
+
+</div>
+
+<h2>My AI Portfolio</h2>
+
+<p>
+    Explore the projects I completed throughout
+    my artificial intelligence course.
+</p>
+
+<div class="row g-4">
+
+    {% for project in projects %}
+
+    <div class="col-md-4">
+
+        <div class="card shadow-sm h-100">
+
+            {% if project.image %}
+
+            <img src="{{ project.image.url }}" class="card-img-top project-image" alt="{{ project.title }}">
+
+            {% endif %}
+
+            <div class="card-body">
+
+                <h5>{{ project.title }}</h5>
+
+                <p>{{ project.summary }}</p>
+
+                <a href="{% url 'portfolio:project_detail' project.id %}" class="btn btn-primary">
+                    View Project
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    {% empty %}
+
+    <p>Projects coming soon.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

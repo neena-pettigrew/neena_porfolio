@@ -1,0 +1,25 @@
+{% extends 'portfolio/base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<h1>My Resume</h1>
+
+<p class="lead">
+    Learn more about my education, professional
+    experience, technical skills, and leadership.
+</p>
+
+<a href="{% static 'portfolio/resume.pdf' %}" class="btn btn-primary mb-4" download>
+    Download Resume
+</a>
+
+<div class="card shadow-sm p-3">
+
+    <iframe src="{% static 'portfolio/resume.pdf' %}" width="100%" height="850" title="Neena Pettigrew Resume">
+    </iframe>
+
+</div>
+
+{% endblock %}

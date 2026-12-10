@@ -1,0 +1,56 @@
+{% extends 'portfolio/base.html' %}
+
+{% block content %}
+
+<h1>My Projects</h1>
+
+<p class="lead mb-4">
+    A collection of my artificial intelligence
+    and application development projects.
+</p>
+
+<div class="row g-4">
+
+    {% for project in projects %}
+
+    <div class="col-md-4">
+
+        <div class="card shadow-sm h-100">
+
+            {% if project.image %}
+
+            <img src="{{ project.image.url }}" class="card-img-top project-image" alt="{{ project.title }}">
+
+            {% endif %}
+
+            <div class="card-body">
+
+                <small class="text-muted">
+                    {{ project.category }}
+                </small>
+
+                <h4 class="mt-2">
+                    {{ project.title }}
+                </h4>
+
+                <p>{{ project.summary }}</p>
+
+                <a href="{% url 'portfolio:project_detail' project.id %}" class="btn btn-primary">
+                    View Project Details
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    {% empty %}
+
+    <p>No projects have been added yet.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
