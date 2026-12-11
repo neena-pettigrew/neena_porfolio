@@ -1,0 +1,110 @@
+[
+{
+  "model": "portfolio.project",
+  "pk": 1,
+  "fields": {
+    "title": "Chatbot Project",
+    "summary": "An AI-powered chatbot designed to assist users throughout the job search and application process.",
+    "category": "Conversational AI",
+    "business_problem": "Searching for jobs and preparing application materials can be a time-consuming and overwhelming process. This chatbot is designed to simplify the process by providing users with personalized assistance and relevant information in one centralized location.",
+    "tools_used": "Generative AI, Prompt Engineering",
+    "key_features": "- Conversational assistance\r\n- Job application guidance\r\n- Personalized responses to user questions",
+    "contribution": "I designed an AI assistant focused on helping users navigate the job application process and developed instructions to guide its responses.",
+    "challenges": "A potential challenge was developing instructions that would allow the chatbot to provide relevant and consistent responses to different user requests.",
+    "lessons_learned": "This project helped me explore how conversational AI and prompt engineering can be used to simplify everyday tasks and improve the user experience.",
+    "image": "projects/Screenshot_2026-12-10_104448.png",
+    "github_link": "",
+    "demo_link": "https://www.chatbase.co/hC9xdz8Lvkc3JhkpZ50GL/help"
+  }
+},
+{
+  "model": "portfolio.project",
+  "pk": 2,
+  "fields": {
+    "title": "n8n Agent Workflow Project",
+    "summary": "An automated multi-agent workflow that manages handyman service requests, calculates customer quotes, assists with scheduling, and automates customer communications.",
+    "category": "Workflow Automation",
+    "business_problem": "A small handyman businesses often spend significant time manually reviewing service requests, calculating prices, scheduling appointments, and communicating with customers. This workflow helps reduce administrative work, improve pricing consistency, and streamline the customer experience.",
+    "tools_used": "- n8n\r\n- Generative AI\r\n- Google Sheets\r\n- Gmail\r\n- JavaScript\r\n- APIs\r\n- JSON",
+    "key_features": "Automated customer request intake\r\n- AI-powered service identification\r\n- Dynamic pricing based on service type, location, and urgency\r\n- Automated quote calculations\r\n- Appointment scheduling assistance\r\n- Automated customer emails\r\n- Business owner notifications",
+    "contribution": "I designed, developed, and tested a multi-agent workflow consisting of intake, pricing, scheduling, and communication agents. I integrated Google Sheets to retrieve pricing information, used JavaScript to calculate customer quotes, and connected Gmail to automate customer communications.",
+    "challenges": "One of my biggest challenges was ensuring that information was passed correctly between the different agents and workflow nodes. I encountered issues with JSON formatting, retrieving the correct pricing information, and configuring API connections. I resolved these issues through debugging and testing individual components of the workflow.",
+    "lessons_learned": "I learned how to integrate multiple AI agents, connect external applications through APIs, and automate business processes. I also gained experience troubleshooting workflows and understanding the importance of accurate data when automating business decisions.",
+    "image": "projects/Screenshot_2026-12-10_105909.png",
+    "github_link": "",
+    "demo_link": "http://127.0.0.1:5678/workflow/HVhoAkTyfajJ48xi"
+  }
+},
+{
+  "model": "portfolio.project",
+  "pk": 3,
+  "fields": {
+    "title": "LangChain Agent Project",
+    "summary": "An AI-powered job search agent designed to help college students find relevant employment opportunities based on their academic background, career interests, and preferred location.",
+    "category": "AI Agents",
+    "business_problem": "College students often struggle to identify relevant job opportunities because of the large number of job listings across different platforms. This agent helps simplify the job search process by identifying relevant opportunities and organizing them in an accessible format.",
+    "tools_used": "- Python\r\n- LangChain\r\n- OpenAI GPT-4o-mini\r\n- Adzuna API\r\n- Google Sheets API\r\n- JSON\r\n- Visual Studio Code",
+    "key_features": "- Personalized job searches based on user preferences\r\n- AI-generated search queries\r\n- Retrieval of real job listings through an API\r\n- Organization of job listings in Google Sheets\r\n- Duplicate listing prevention\r\n- Job title, company, location, and available salary information",
+    "contribution": "I developed a Python-based AI agent using LangChain and integrated external APIs to retrieve and organize relevant job listings. I designed the agent to generate search queries based on user input and store the results in Google Sheets.",
+    "challenges": "One of the challenges of this project was connecting multiple APIs and ensuring that information was formatted correctly as it moved between the AI agent, job search platform, and Google Sheets.",
+    "lessons_learned": "I learned how AI agents can interact with external tools and retrieve real-world information. I also developed a better understanding of API integration, structured data, and the differences between traditional chatbots and AI agents.",
+    "image": "projects/Screenshot_2026-12-10_112328.png",
+    "github_link": "https://github.com/neena-pettigrew/langchain_project_1-1.git",
+    "demo_link": ""
+  }
+},
+{
+  "model": "portfolio.project",
+  "pk": 4,
+  "fields": {
+    "title": "Movie Trailer Project",
+    "summary": "An AI-generated science fiction thriller trailer about three college friends trapped in a recurring time loop moments before a New York City subway explosion.",
+    "category": "Generative AI and Digital Media",
+    "business_problem": "Traditional video production can require significant financial resources, specialized equipment, and extensive production time. Generative AI provides an alternative way to develop creative media and communicate visual concepts with fewer production resources.",
+    "tools_used": "- Google AI Studio Media Tools\r\n- Generative AI\r\n- Prompt Engineering",
+    "key_features": "- AI-generated cinematic visuals\r\n- Original science fiction storyline\r\n- Recurring time-loop narrative\r\n- Character development\r\n- Visual storytelling\r\n- Psychological mystery and suspense",
+    "contribution": "I contributed to the development of the storyline, characters, and creative direction for an AI-generated movie trailer. The project involved translating an original story concept into visual prompts and developing a cohesive cinematic experience.",
+    "challenges": "One of the challenges associated with generating AI-powered media was maintaining consistency in character appearances, environments, and visual style across different scenes while accurately communicating the intended storyline.",
+    "lessons_learned": "This project helped me understand how generative AI can support creative storytelling and digital media production. I also learned about the importance of detailed prompts, visual consistency, and human creative direction when developing AI-generated content.",
+    "image": "projects/Screenshot_2026-12-10_114753.png",
+    "github_link": "",
+    "demo_link": "https://baylor0-my.sharepoint.com/:v:/g/personal/neena_pettigrew1_baylor_edu/IQCafJPMfM0HT4eeMA1E0FCcAVseIkRc7xY5HR9J43KqFko?referrer=Outlook.Web&referrerScenario=email-linkwithembed"
+  }
+},
+{
+  "model": "portfolio.project",
+  "pk": 5,
+  "fields": {
+    "title": "Machine Learning Project",
+    "summary": "A Python-based machine learning project that uses historical data to train and evaluate a predictive model.",
+    "category": "Machine Learning and Data Analytics",
+    "business_problem": "Organizations collect large amounts of data but may struggle to identify meaningful patterns and use that information to make predictions. Machine learning allows organizations to analyze existing data and support more informed decision-making.",
+    "tools_used": "- Python\r\n- scikit-learn",
+    "key_features": "Dataset exploration\r\nData preparation\r\nTraining and testing datasets\r\nMachine learning model development\r\nModel performance evaluation\r\nPredictive analysis",
+    "contribution": "I worked with a dataset to develop and evaluate a machine learning model using Python and scikit-learn.",
+    "challenges": "Understanding how to prepare data and evaluate whether a machine learning model produces accurate and reliable predictions.",
+    "lessons_learned": "I gained a better understanding of supervised machine learning, model training, testing, predictive analytics, and the importance of data quality when developing machine learning solutions.",
+    "image": "projects/Screenshot_2026-12-10_124924.png",
+    "github_link": "https://github.com/neena-pettigrew/ml_project.git",
+    "demo_link": ""
+  }
+},
+{
+  "model": "portfolio.project",
+  "pk": 6,
+  "fields": {
+    "title": "Pickleball League and Tournament Management System",
+    "summary": "A Django-based web application that simplifies pickleball league and tournament management through automated scheduling, court assignments, score tracking, and player management.",
+    "category": "Full-Stack Web Application Development",
+    "business_problem": "Pickleball league administrators often struggle with scheduling games, assigning courts, tracking scores, and accommodating different league formats. Existing platforms do not always provide the flexibility needed to manage these activities effectively. This application was developed to address these limitations, reduce administrative work, and improve the experience for administrators, players, and spectators.",
+    "tools_used": "Python\r\nDjango\r\nSQLite\r\nHTML\r\nCSS\r\nBootstrap\r\nVisual Studio Code\r\nGit and GitHub\r\nRender\r\nGenerative AI",
+    "key_features": "- Automated game scheduling and court assignments\r\n- Customizable league duration and number of games\r\n- Support for doubles and scramble formats\r\n- Manual adjustments to game dates, times, and courts\r\n- Player and team management\r\n- Score entry and leaderboard tracking\r\n- Role-based permissions and authentication\r\n- Individual player schedules\r\n- Administrator control over player score submissions",
+    "contribution": "I gathered requirements through a client interview and translated the client's business needs into functional application features. I developed Django models, views, templates, and scheduling functionality. I also implemented user permissions, tested the application, resolved technical issues, and deployed the website using GitHub and Render.",
+    "challenges": "My biggest challenge was developing a flexible scheduling system that could accommodate different numbers of players, teams, courts, games, and league durations. I also had to ensure that administrators could manually adjust automatically generated schedules and that players could access their updated schedules without compromising administrator control.",
+    "lessons_learned": "I learned how to translate real-world business requirements into a functional web application. I strengthened my understanding of Django, database relationships, authentication, scheduling logic, and application deployment. I also learned how to use generative AI as a development tool while testing and refining its outputs to ensure they met the client's requirements.",
+    "image": "projects/Screenshot_2026-12-10_130116.png",
+    "github_link": "https://github.com/neena-pettigrew/pickleball_project.git",
+    "demo_link": "https://pickleball-project-7ekr.onrender.com/?utm_source=chatgpt.com"
+  }
+}
+]

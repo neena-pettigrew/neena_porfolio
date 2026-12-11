@@ -40,6 +40,7 @@ RENDER_HOST = os.environ.get(
 
 if RENDER_HOST:
     ALLOWED_HOSTS.append(RENDER_HOST)
+    CSRF_TRUSTED_ORIGINS = ['https://' + RENDER_HOST]
 
 
 # Application definition
