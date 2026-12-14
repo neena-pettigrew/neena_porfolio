@@ -18,7 +18,9 @@
 
 {% if project.image %}
 
-<img src="{{ project.image.url }}" class="img-fluid rounded shadow-sm mb-4" alt="{{ project.title }}"
+<img src="{{ project.image.url }}"
+    class="img-fluid rounded shadow-sm mb-4 d-block mx-auto"
+    alt="{{ project.title }}"
     style="max-height: 500px;">
 
 {% endif %}
